@@ -3,7 +3,7 @@
 1. Update the icons in `src`
 1. Commit changes to GitHub
 1. Create a new release on GitHub
-1. Publishing packages to NPM (see below)
+1. Publish packages to NPM (see below)
 
 ## Publishing packages to NPM
 
