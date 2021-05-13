@@ -2,7 +2,7 @@
 
 1. Update the icons in `src`
 1. Commit changes to GitHub
-1. Create a new release on GitHub (packages will be automatically published to NPM)
+1. Create a new release on GitHub (packages will be [automatically published to NPM](https://github.com/Make-Lemonade/iconicicons/actions/workflows/npm-publish.yml))
 
 ## Manually publishing packages to NPM
 
