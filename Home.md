@@ -3,9 +3,11 @@
 1. Update the icons in `src`
 1. Commit changes to GitHub
 1. Create a new release on GitHub
-1. Publish packages to NPM (see below)
+1. Packages will be automatically published to NPM
 
-## Publishing packages to NPM
+## Manually publishing packages to NPM
+
+**Note:** This should happen automatically in a GitHub Action and should not need to be run manually. These instructions are for reference only.
 
 1. Update the version number in `package.json`
 1. Run `npm publish`
