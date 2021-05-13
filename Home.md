@@ -6,7 +6,7 @@
 
 ## Manually publishing packages to NPM
 
-**Note:** This should happen automatically in a GitHub Action and should not need to be run manually. These instructions are for reference only.
+**Note:** This should happen [automatically in a GitHub Action](https://github.com/Make-Lemonade/iconicicons/actions/workflows/npm-publish.yml) and should not need to be run manually. These instructions are for reference only.
 
 1. Update the version number in `package.json`
 1. Run `npm publish`
