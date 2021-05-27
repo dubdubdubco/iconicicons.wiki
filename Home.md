@@ -1,6 +1,7 @@
 ## Release steps
 
 1. Update the icons in `src`
+1. Update the version number in the `package.json` file and sub `package.json` files (`vue/package.json`, `vue3/package.json`, `react/package.json`)
 1. Commit changes to GitHub
 1. Create a new release on GitHub (packages will be [automatically published to NPM](https://github.com/Make-Lemonade/iconicicons/actions/workflows/npm-publish.yml))
 
